@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ruff_cache/
+.pytest_cache/
+# local saved speed (F6/F7)
+windows/airpods_mouse_settings.json
+# Xcode
+xcuserdata/
+DerivedData/
+*.xcuserstate
+.DS_Store
